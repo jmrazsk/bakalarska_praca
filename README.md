@@ -21,21 +21,14 @@ Projekt skúma, či sa dá automaticky rozpoznať, že za účtom alebo textom n
 |---|---|
 | `README.md` | tento súbor – všetky informácie o projekte |
 | `requirements.txt` | zoznam knižníc potrebných na spustenie projektu |
-| `src/` | zdrojový kód, notebooky, dáta, modely a výsledky (podrobnosti nižšie) |
-| `doc/` | technická dokumentácia (zápisník z práce, report) |
-
-Obsah `src/`:
-
-| Cesta | Obsah |
-|---|---|
+| `src/` | skripty (`prepare_cresci.py`, `evaluation.py`, ...) a dáta v `src/data/` |
 | `src/data/raw/` | surové datasety (nie sú v gite, pozri "Veľké súbory a datasety") |
 | `src/data/processed/` | pripravené súbory (`cresci_prepared.csv`, `unmasking_clean.csv`) |
-| `src/notebooks/` | `01` explorácia dát, `02` detekcia botov, `03` detekcia AI textov, `04` cross-model test |
-| `src/prepare_cresci.py` | príprava datasetu Cresci-17 |
-| `src/evaluation.py` | spoločné funkcie na metriky a confusion matrix |
-| `src/models/` | uložené natrénované modely (nie sú v gite) |
-| `src/app/` | Streamlit aplikácia |
-| `src/results/` | tabuľky s metrikami a grafy |
+| `notebooks/` | `01` explorácia dát, `02` detekcia botov, `03` detekcia AI textov, `04` cross-model test |
+| `models/` | uložené natrénované modely (nie sú v gite) |
+| `app/` | Streamlit aplikácia |
+| `results/` | tabuľky s metrikami a grafy |
+| `report/` | zápisník z práce a report |
 
 ## Datasety
 
@@ -72,7 +65,7 @@ Pri botoch sa porovnáva: iba metadáta, iba text, metadáta a text spolu. Pri A
 
 ## Výsledky
 
-*Doplniť zo súborov `src/results/bot_results.csv` a `src/results/ai_text_results.csv`.*
+*Doplniť zo súborov `results/bot_results.csv` a `results/ai_text_results.csv`.*
 
 ### Detekcia botov (test)
 
@@ -112,14 +105,14 @@ pip install -r requirements.txt
 
 2. Stiahni datasety podľa časti "Veľké súbory a datasety" nižšie a ulož ich do `src/data/raw/`.
 3. Priprav dáta: spusti `python src/prepare_cresci.py` (vytvorí `src/data/processed/cresci_prepared.csv`). Pripravený `unmasking_clean.csv` vznikne podľa postupu v notebooku `01_exploracia_dat.ipynb`.
-4. Notebooky v `src/notebooks/` spúšťaj v poradí `01` až `04`.
-5. Aplikácia: `streamlit run src/app/app.py`
+4. Notebooky v `notebooks/` spúšťaj v poradí `01` až `04`.
+5. Aplikácia: `streamlit run app/app.py`
 
 Transformery sa pohodlne trénujú na GPU (napr. Google Colab alebo Kaggle).
 
 ## Príručky a podporné dokumenty
 
-Technická dokumentácia a zápisník z práce sú v priečinku `doc/`.
+Zápisník z práce a report sú v priečinku `report/`.
 
 ## Referencie
 
