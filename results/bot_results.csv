@@ -3,7 +3,17 @@ experiment,split,accuracy,precision,recall,f1
 1a Metadáta – Logistic Regression,test,0.9712,0.9795,0.9597,0.9695
 1b Metadáta – Random Forest,val,0.9839,0.9932,0.9732,0.9831
 1b Metadáta – Random Forest,test,0.9744,0.993,0.953,0.9726
+1c Metadáta – XGBoost,val,0.9839,0.9932,0.9732,0.9831
+1c Metadáta – XGBoost,test,0.9776,0.9931,0.9597,0.9761
 2 Text – TF-IDF + LR,val,1.0,1.0,1.0,1.0
 2 Text – TF-IDF + LR,test,0.9968,1.0,0.9933,0.9966
+2b Text – TF-IDF + Linear SVM,val,1.0,1.0,1.0,1.0
+2b Text – TF-IDF + Linear SVM,test,0.9968,1.0,0.9933,0.9966
+2c Text – TF-IDF + XGBoost,val,1.0,1.0,1.0,1.0
+2c Text – TF-IDF + XGBoost,test,0.9968,1.0,0.9933,0.9966
 3 Metadáta + text – LR,val,0.9871,0.9932,0.9799,0.9865
 3 Metadáta + text – LR,test,0.9904,1.0,0.9799,0.9898
+3b Metadáta + text – Linear SVM,val,0.9968,1.0,0.9933,0.9966
+3b Metadáta + text – Linear SVM,test,0.9968,1.0,0.9933,0.9966
+3c Metadáta + text – XGBoost,val,1.0,1.0,1.0,1.0
+3c Metadáta + text – XGBoost,test,0.9968,1.0,0.9933,0.9966
