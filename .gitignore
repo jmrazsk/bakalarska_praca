@@ -1,2 +1,22 @@
-src/data/raw/cresci-2017/genuine_accounts/tweets.csv
-src/data/raw/cresci-2017/social_spambots_1/tweets.csv
+# Surové datasety (veľké, stiahnu sa podľa README)
+**/data/raw/*
+!**/data/raw/.gitkeep
+
+# Natrénované modely a checkpointy (veľké)
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.safetensors
+*.bin
+checkpoints/
+
+# Python a prostredie
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
